@@ -6,13 +6,13 @@ This node pack now exposes a single node only:
 
 It loads the official DiffiT checkpoint, creates latent noise from `seed`, samples with the official pipeline path, decodes with the selected VAE, and outputs `IMAGE`.
 
-## Class IDs
+## Class IDs ITS A LIE dont use 0 
 
 `class_id` is zero-based:
 
-- `0` = tench
-- `1` = goldfish
-- `2` = great white shark
+- `1` = tench
+- `2` = goldfish
+- `3` = great white shark
 
 ## Install
 
