@@ -16,9 +16,6 @@ It loads the official DiffiT checkpoint, creates latent noise from `seed`, sampl
 
 ## Install
 
-```powershell
-C:\Users\xcool\AppData\Roaming\StabilityMatrix\Packages\ComfyUI-rect\venv\Scripts\python.exe -m pip install -r C:\Users\xcool\AppData\Roaming\StabilityMatrix\Packages\ComfyUI-rect\custom_nodes\ComfyUI-DiffiT\requirements.txt
-```
 
 Restart ComfyUI after install.
 
@@ -26,11 +23,8 @@ Restart ComfyUI after install.
 
 Preferred Stability Matrix path:
 
-`C:\Users\xcool\AppData\Roaming\StabilityMatrix\Models\DiffusionModels`
-
 Fallback ComfyUI path:
 
-`C:\Users\xcool\AppData\Roaming\StabilityMatrix\Packages\ComfyUI-rect\models\diffusion_models`
 
 Required filenames:
 
